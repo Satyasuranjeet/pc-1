@@ -1,0 +1,79 @@
+    @import url('https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        height: 100vh;
+        background: #404A65;
+    }
+
+    .author-info {
+        font-size: 14px;
+        text-align: center;
+        margin-top: 16px;
+        color: rgb(55, 65, 81);
+    }
+
+    .author-info a {
+        text-decoration: none;
+    }
+
+    .top{
+        text-align: center;
+    }
+
+    .heading {
+        margin-top: 30px;
+        font-family: 'Kanit', sans-serif;
+        font-weight: 900;
+        font-size: 64px;
+        color: #ECEDF0;
+       text-shadow: 2px 2px 0px #35383f;
+-webkit-text-stroke-width: 5px;
+-webkit-text-stroke-color: #35383f;
+    }
+
+    .sub-heading{
+        font-family: 'Kanit', sans-serif;
+        font-weight: 600;
+        font-size: 24px;
+        color: #ECEDF0;
+       
+    } 
+    .c-text{
+         font-family: 'Kanit', sans-serif;
+        font-weight: 600;
+        font-size: 20px;
+        color: #ECEDF0;
+    }
+    button{
+        font-family: 'Kanit', sans-serif;
+        font-weight: 600;
+        font-size: 20px;
+        color: #ECEDF0; 
+        background: #1F6FB0;
+        padding: 7px 30px;
+        border: none;
+        border-radius: 7px;
+        box-shadow: 0px 4px 0px 0px #23649b;
+    }
+    .middle{
+        padding: 50px;
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         flex-direction:column
+    }
+    img{
+        height: 100px;
+        width: 100px;
+    }
+    .middle p{
+        margin-bottom: 39px;
+
+    }
+   
